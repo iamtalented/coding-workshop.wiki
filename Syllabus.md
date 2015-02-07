@@ -39,3 +39,4 @@ Store data from forms into sqlite DB's, and then show the data on another page.
 Basic HTML introduction, with introduction to Bootstrap
 
 # Wrapping up
+Introduce Tools like heroku, and help them push their applications to heroku.
